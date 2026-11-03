@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Appointment Booking</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; margin: 0; background: #f4f8fb; 
+        }
+        nav { 
+            background: #176b87; padding: 18px; 
+        }
+        nav a { 
+            color: white; margin-right: 18px; text-decoration: none; 
+        }
+        .hero { 
+            text-align: center; padding: 70px 20px;
+        
+        }
+        .hero h1 {
+             color: #176b87; 
+            }
+        .button {
+            display: inline-block;
+            padding: 12px 18px;
+            background: #176b87;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 8px;
+            
+        }
+    </style>
+</head>
+<body>
+<nav>
+    <a th:href="@{/}">Home</a>
+    <a th:href="@{/doctors}">Doctors</a>
+    <a th:href="@{/appointments/new}">Book Appointment</a>
+    <a th:href="@{/appointments}">My Appointments</a>
+
+    <form th:action="@{/logout}" method="post" style="display:inline">
+        <button type="submit">Logout</button>
+    </form>
+</nav>
+
+<div class="hero">
+    <h1>Welcome to Doctor Appointment Booking</h1>
+    <p>Find a doctor and book your appointment easily.</p>
+
+    <a class="button" th:href="@{/doctors}">Find a Doctor</a>
+    <a class="button" th:href="@{/appointments/new}">Book Appointment</a>
+</div>
+</body>
+</html>
