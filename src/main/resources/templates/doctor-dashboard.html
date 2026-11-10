@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background: #f4f8fb;
+            
+        }
+
+        h1, h2 {
+            color: #176b87;
+        }
+
+        table {
+
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background: #176b87;
+            color: white;
+        }
+
+        a {
+            color: #176b87;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Doctor Dashboard</h1>
+
+<p>
+    <a th:href="@{/}">Home</a> |
+    <a th:href="@{/logout}">Logout</a>
+</p>
+
+<h2>My Appointments</h2>
+
+<table>
+    <thead>
+    <tr>
+        <th>Patient</th>
+        <th>Date</th>
+        <th>Time</th>
+        <th>Status</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    <tr th:each="appointment : ${appointments}">
+        <td th:text="${appointment.patient.username}"></td>
+        <td th:text="${appointment.appointmentDate}"></td>
+        <td th:text="${appointment.appointmentTime}"></td>
+        <td th:text="${appointment.status}"></td>
+    </tr>
+
+    <tr th:if="${#lists.isEmpty(appointments)}">
+        <td colspan="4">No appointments found.</td>
+    </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
