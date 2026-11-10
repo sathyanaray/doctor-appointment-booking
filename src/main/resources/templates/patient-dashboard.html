@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background: #f4f8fb;
+        }
+
+        h1 {
+            color: #176b87;
+        }
+
+        h2 {
+            color: #176b87;
+            margin-top: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background: #176b87;
+            color: white;
+        }
+
+        a {
+            color: #176b87;
+        }
+
+        .button {
+            display: inline-block;
+            background: #176b87;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+
+        .button:hover {
+            background: #12566d;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Patient Dashboard</h1>
+
+<p>
+    <a th:href="@{/}">Home</a> |
+    <a th:href="@{/doctors}">Available Doctors</a> |
+    <a th:href="@{/logout}">Logout</a>
+</p>
+
+<h2>Book an Appointment</h2>
+
+<p>Find a doctor and book your appointment.</p>
+
+<p>
+    <a class="button" th:href="@{/doctors}">View Available Doctors</a>
+</p>
+
+<h2>My Appointments</h2>
+
+<table>
+    <thead>
+    <tr>
+        <th>Doctor</th>
+        <th>Date</th>
+        <th>Time</th>
+        <th>Status</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    <tr th:each="appointment : ${appointments}">
+        <td th:text="${appointment.doctor.name}"></td>
+        <td th:text="${appointment.appointmentDate}"></td>
+        <td th:text="${appointment.appointmentTime}"></td>
+        <td th:text="${appointment.status}"></td>
+    </tr>
+
+    <tr th:if="${#lists.isEmpty(appointments)}">
+        <td colspan="4">You have no appointments yet.</td>
+    </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
