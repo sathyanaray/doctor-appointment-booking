@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Doctors</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; margin: 30px; background: #f4f8fb; 
+        }
+        h1 { 
+            color: #176b87; 
+        }
+        table { 
+            width: 100%; border-collapse: collapse; background: white; 
+        }
+        th, td { 
+            padding: 12px; border: 1px solid #ddd; text-align: left; 
+        }
+        th { 
+            background: #176b87; color: white; 
+        }
+        a { 
+            color: #176b87; 
+        }
+    </style>
+</head>
+<body>
+<h1>Available Doctors</h1>
+
+<p><a th:href="@{/}">Home</a> |
+   <a th:href="@{/appointments/new}">Book Appointment</a></p>
+
+<table>
+    <thead>
+    <tr>
+        <th>Name</th>
+        <th>Specialty</th>
+        <th>Location</th>
+        <th>Action</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="doctor : ${doctors}">
+        <td th:text="${doctor.name}"></td>
+        <td th:text="${doctor.specialty}"></td>
+        <td th:text="${doctor.location}"></td>
+        <td><a th:href="@{/appointments/new}">Book</a></td>
+    </tr>
+
+    
+    <tr th:if="${#lists.isEmpty(doctors)}">
+        <td colspan="4">No doctors are currently available.</td>
+    </tr>
+    </tbody>
+</table>
+</body>
+</html>

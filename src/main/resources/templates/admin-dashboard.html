@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background: #f4f8fb;
+        }
+
+        h1, h2 {
+            color: #176b87;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background: #176b87;
+            color: white;
+        }
+
+        a {
+            color: #176b87;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Admin Dashboard</h1>
+
+<p>
+    <a th:href="@{/}">Home</a> |
+    <a th:href="@{/doctors}">Available Doctors</a> |
+    <a th:href="@{/logout}">Logout</a>
+</p>
+
+<h2>Registered Users</h2>
+
+<table>
+    <thead>
+    <tr>
+        <th>Username</th>
+        <th>Role</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    <tr th:each="user : ${users}">
+        <td th:text="${user.username}"></td>
+        <td th:text="${user.role}"></td>
+    </tr>
+
+    <tr th:if="${#lists.isEmpty(users)}">
+        <td colspan="2">No registered users found.</td>
+    </tr>
+    </tbody>
+</table>
+
+<h2>Available Doctors</h2>
+
+<table>
+    <thead>
+    <tr>
+        <th>Name</th>
+        <th>Specialty</th>
+        <th>Location</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    <tr th:each="doctor : ${doctors}">
+        <td th:text="${doctor.name}"></td>
+        <td th:text="${doctor.specialty}"></td>
+        <td th:text="${doctor.location}"></td>
+    </tr>
+
+    <tr th:if="${#lists.isEmpty(doctors)}">
+        <td colspan="3">No doctors found</td>
+    </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
