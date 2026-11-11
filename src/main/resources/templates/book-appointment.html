@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f8fb; margin: 30px; }
+        .container {
+            max-width: 500px; margin: auto; background: white;
+            padding: 25px; border-radius: 10px;
+        }
+        h1 { color: #176b87; }
+        input, select, textarea, button {
+            width: 100%; box-sizing: border-box; padding: 12px; margin: 8px 0;
+        }
+        button { background: #176b87; color: white; border: none; cursor: pointer; }
+        .error { color: #c62828; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Book an Appointment</h1>
+
+    <p class="error" th:if="${errorMessage}"
+       th:text="${errorMessage}"></p>
+
+    <form th:action="@{/appointments}" method="post">
+        <label>Select Doctor</label>
+        <select name="doctorId" required>
+            <option value="">Choose a doctor</option>
+            <option th:each="doctor : ${doctors}"
+                    th:value="${doctor.id}"
+                    th:text="${doctor.name + ' - ' + doctor.specialty}">
+            </option>
+        </select>
+
+        <label>Appointment Date</label>
+        <input type="date" name="appointmentDate"
+               th:min="${today}" required>
+
+        <label>Appointment Time</label>
+        <select name="appointmentTime" required>
+            <option value="">Choose a time</option>
+            <option value="09:00">09:00 AM</option>
+            <option value="10:00">10:00 AM</option>
+            <option value="11:00">11:00 AM</option>
+            <option value="12:00">12:00 PM</option>
+            <option value="14:00">02:00 PM</option>
+            <option value="15:00">03:00 PM</option>
+            <option value="16:00">04:00 PM</option>
+        </select>
+
+        <label>Reason for Visit</label>
+        <textarea name="reason" rows="4"
+                  maxlength="500"
+                  placeholder=></textarea>
+
+        <button type="submit">Confirm Appointment</button>
+    </form>
+
+    <p><a th:href="@{/appointments}">View My Appointments</a></p>
+    <p><a th:href="@{/}">Back to Home</a></p>
+</div>
+</body>
+</html>
