@@ -61,5 +61,6 @@ public class RegistrationService {
         user.setRole("ROLE_PATIENT");
 
         return appUserRepo.save(user);
+        
     }
 }
