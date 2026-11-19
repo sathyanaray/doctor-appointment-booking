@@ -60,6 +60,7 @@ public class RegistrationService {
         user.setPassword(passwordEncoder.encode(password));
         user.setRole("ROLE_PATIENT");
 
+        
         return appUserRepo.save(user);
         
     }
