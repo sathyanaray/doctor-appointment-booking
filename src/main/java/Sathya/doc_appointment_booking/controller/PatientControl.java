@@ -42,5 +42,6 @@ public class PatientControl {
         );
 
         return "patient-dashboard";
+
     }
 }
