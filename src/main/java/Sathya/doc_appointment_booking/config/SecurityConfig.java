@@ -31,8 +31,7 @@ public class SecurityConfig {
 
    @Bean
     public DaoAuthenticationProvider authenticationProvider() {
-    DaoAuthenticationProvider provider =
-            new DaoAuthenticationProvider(customerUserService);
+    DaoAuthenticationProvider provider = new DaoAuthenticationProvider(customerUserService);
 
     provider.setPasswordEncoder(passwordEncoder());
 
@@ -49,14 +48,11 @@ public class SecurityConfig {
                     .anyMatch(a -> a.getAuthority().equals("ROLE_DOCTOR"));
 
             if (isAdmin) {
-                response.sendRedirect(
-                        request.getContextPath() + "/admin/dashboard");
+                response.sendRedirect(request.getContextPath() + "/admin/dashboard");
             } else if (isDoctor) {
-                response.sendRedirect(
-                        request.getContextPath() + "/doctor/dashboard");
+                response.sendRedirect(request.getContextPath() + "/doctor/dashboard");
             } else {
-                response.sendRedirect(
-                        request.getContextPath() + "/patient/dashboard");
+                response.sendRedirect(request.getContextPath() + "/patient/dashboard");
             }
         };
     }
@@ -65,28 +61,21 @@ public class SecurityConfig {
     public SecurityFilterChain securityFilterChain(HttpSecurity http)
             throws Exception {
 
-        http
-            .authenticationProvider(authenticationProvider())
-
-            .authorizeHttpRequests(auth -> auth
-                .requestMatchers(
+        http.authenticationProvider(authenticationProvider()).authorizeHttpRequests(auth -> auth
+            .requestMatchers(
                         "/login",
                         "/register",
-                        "/error"
-                ).permitAll()
+                        "/error").permitAll()
 
                 .requestMatchers("/admin/**").hasRole("ADMIN")
                 .requestMatchers("/doctor/**").hasRole("DOCTOR")
                 .requestMatchers("/patient/**").hasRole("PATIENT")
 
-                .requestMatchers(
-                        "/appointments/**"
-                ).hasRole("PATIENT")
+                .requestMatchers("/appointments/**").hasRole("PATIENT")
 
-                .requestMatchers(
-                        "/",
-                        "/doctors"
-                ).authenticated()
+                .requestMatchers("/","/doctors").authenticated()
+
+
 
                 .anyRequest().authenticated()
             )
@@ -95,7 +84,11 @@ public class SecurityConfig {
                 .loginPage("/login")
                 .successHandler(authenticationSuccessHandler())
                 .permitAll()
+
+
             )
+
+
 
             .logout(logout -> logout
                 .logoutSuccessUrl("/login?logout")
