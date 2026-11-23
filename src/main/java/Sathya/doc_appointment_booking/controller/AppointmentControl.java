@@ -100,4 +100,39 @@ public class AppointmentControl {
 
         return "appointments";
     }
+
+
+ @PostMapping("/appointments/{id}/cancel")
+    public String cancelAppointment(
+            @PathVariable Long id,
+            Authentication authentication,
+            RedirectAttributes redirectAttributes) {
+
+        try {
+            AppUser patient = appUserRepo
+                    .findByUsername(authentication.getName())
+                    .orElseThrow(() ->
+                            new IllegalArgumentException(
+                                    "Patient account not found."
+                            ));
+
+            appointmentService.cancelAppointment(
+                    id,
+                    patient.getId()
+            );
+
+            redirectAttributes.addFlashAttribute(
+                    "successMessage",
+                    "Appointment cancelled successfully."
+            );
+
+        } catch (IllegalArgumentException ex) {
+            redirectAttributes.addFlashAttribute(
+                    "errorMessage", ex.getMessage()
+            );
+        }
+
+        return "redirect:/appointments";
+    }
 }
+
