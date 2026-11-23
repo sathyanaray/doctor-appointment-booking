@@ -76,7 +76,6 @@ public class SecurityConfig {
                 .requestMatchers("/","/doctors").authenticated()
 
 
-
                 .anyRequest().authenticated()
             )
 
