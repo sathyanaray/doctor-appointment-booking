@@ -76,7 +76,7 @@ public class SecurityConfig {
                 .requestMatchers("/","/doctors").authenticated()
 
 
-                
+                .anyRequest().authenticated()
             )
 
             .formLogin(form -> form
