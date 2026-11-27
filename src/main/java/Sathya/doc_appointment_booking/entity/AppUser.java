@@ -1,5 +1,6 @@
 package Sathya.doc_appointment_booking.entity;
 import jakarta.persistence.*;
+import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "app_users")
@@ -19,6 +20,12 @@ public class AppUser {
 
     @Column(nullable = false, length = 20)
     private String role = "ROLE_PATIENT";
+
+    @Column(name = "failed_attempts", nullable = false)
+    private int failedAttempts = 0;
+
+    @Column(name = "lock_until")
+    private LocalDateTime lockUntil;
 
     public AppUser() {
     }
@@ -65,6 +72,25 @@ public class AppUser {
 
     public void setRole(String role) {
         this.role = role;
+    }
+        public int getFailedAttempts() {
+        return failedAttempts;
+    }
+
+    public void setFailedAttempts(int failedAttempts) {
+        this.failedAttempts = failedAttempts;
+    }
+
+    public LocalDateTime getLockUntil() {
+        return lockUntil;
+    }
+
+    public void setLockUntil(LocalDateTime lockUntil) {
+        this.lockUntil = lockUntil;
+    }
+
+    public boolean isLocked() {
+        return lockUntil != null && lockUntil.isAfter(LocalDateTime.now());
     }
     
 }
