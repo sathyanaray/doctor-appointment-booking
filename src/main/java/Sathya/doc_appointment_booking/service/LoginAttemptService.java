@@ -39,4 +39,15 @@ public class LoginAttemptService {
                     appUserRepo.save(user);
                 });
     }
+      @EventListener
+    @Transactional
+    public void onSuccess(AuthenticationSuccessEvent event) {
+        appUserRepo.findByUsername(event.getAuthentication().getName())
+                .filter(u -> u.getFailedAttempts() > 0 || u.getLockUntil() != null)
+                .ifPresent(user -> {
+                    user.setFailedAttempts(0);
+                    user.setLockUntil(null);
+                    appUserRepo.save(user);
+                });
+    }
 }
