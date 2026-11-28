@@ -46,7 +46,7 @@
             color: #087443; 
         }
         .error { 
-            color: #c62828;
+                color: #c62828;
          }
     </style>
 </head>
@@ -59,20 +59,18 @@
     </p>
     <p class="message" th:if="${successMessage}"
        th:text="${successMessage}"></p>
-    <p class="error" th:if="${param.error}">
-        Invalid username or password.
+        <p class="error" th:if="${param.error}">
+        Invalid username or password, or the account is temporarily locked after too many failed attempts.
     </p>
     <p class="error" th:if="${errorMessage}"
        th:text="${errorMessage}"></p>
 
     <form th:action="@{/login}" method="post">
         <label>Username</label>
-        <input type="text" name="username"
-               placeholder="Enter username" required>
+        <input type="text" name="username" placeholder="Enter username" required>
 
         <label>Password</label>
-        <input type="password" name="password"
-               placeholder="Enter password" required>
+        <input type="password" name="password" placeholder="Enter password" required>
 
         <button type="submit">Login</button>
     </form>

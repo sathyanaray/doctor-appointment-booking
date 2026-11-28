@@ -29,6 +29,7 @@ public class CustomerUserService implements UserDetailsService {
         return User.withUsername(appUser.getUsername())
                 .password(appUser.getPassword())
                 .authorities(appUser.getRole())
+                .accountLocked(appUser.isLocked()) 
                 .build();
     }
 }
