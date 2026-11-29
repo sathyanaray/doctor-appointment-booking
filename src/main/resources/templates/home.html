@@ -41,9 +41,13 @@
     <a th:href="@{/appointments/new}">Book Appointment</a>
     <a th:href="@{/appointments}">My Appointments</a>
 
-    <form th:action="@{/logout}" method="post" style="display:inline">
-        <button type="submit">Logout</button>
-    </form>
+    <div style="float: right; display: flex; align-items: center; gap: 15px;">
+        <span style="color: white;" th:text="${username}"></span>
+
+        <form th:action="@{/logout}" method="post" style="display: inline;">
+            <button type="submit">Logout</button>
+        </form>
+    </div>
 </nav>
 
 <div class="hero">
@@ -52,6 +56,7 @@
 
     <a class="button" th:href="@{/doctors}">Find a Doctor</a>
     <a class="button" th:href="@{/appointments/new}">Book Appointment</a>
+
 </div>
 </body>
 </html>

@@ -28,6 +28,7 @@ public class PatientControl {
     public String dashboard(
             Authentication authentication,
             Model model) {
+                
 
         AppUser patient = appUserRepo
                 .findByUsername(authentication.getName())

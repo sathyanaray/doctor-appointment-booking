@@ -51,8 +51,7 @@ public class AppointmentControl {
             AppUser patient = appUserRepo
                     .findByUsername(authentication.getName())
                     .orElseThrow(() ->
-                            new IllegalArgumentException(
-                                    "Patient account not found."
+                            new IllegalArgumentException("Patient account not found."
                             ));
 
             appointmentService.bookAppointment(
@@ -112,14 +111,9 @@ public class AppointmentControl {
             AppUser patient = appUserRepo
                     .findByUsername(authentication.getName())
                     .orElseThrow(() ->
-                            new IllegalArgumentException(
-                                    "Patient account not found."
-                            ));
+                            new IllegalArgumentException( "Patient account not found."));
 
-            appointmentService.cancelAppointment(
-                    id,
-                    patient.getId()
-            );
+            appointmentService.cancelAppointment(id,patient.getId());
 
             redirectAttributes.addFlashAttribute(
                     "successMessage",

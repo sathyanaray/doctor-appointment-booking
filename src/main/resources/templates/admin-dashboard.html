@@ -7,34 +7,36 @@
     <title>Admin Dashboard</title>
 
     <style>
-        body {
+        body{
             font-family: Arial, sans-serif;
             margin: 30px;
             background: #f4f8fb;
+
+
         }
 
-        h1, h2 {
+        h1,h2{
             color: #176b87;
         }
 
-        table {
+        table{
             width: 100%;
             border-collapse: collapse;
+
             background: white;
         }
 
-        th, td {
+        th,td{
             padding: 12px;
             border: 1px solid #ddd;
             text-align: left;
         }
 
-        th {
+        th{
             background: #176b87;
             color: white;
         }
-
-        a {
+        a{
             color: #176b87;
         }
     </style>
@@ -57,15 +59,13 @@
     <tr>
         <th>Username</th>
         <th>Role</th>
-    </tr>
-    </thead>
+    </tr></thead>
 
     <tbody>
     <tr th:each="user : ${users}">
         <td th:text="${user.username}"></td>
         <td th:text="${user.role}"></td>
     </tr>
-
     <tr th:if="${#lists.isEmpty(users)}">
         <td colspan="2">No registered users found.</td>
     </tr>
@@ -80,8 +80,7 @@
         <th>Name</th>
         <th>Specialty</th>
         <th>Location</th>
-    </tr>
-    </thead>
+    </tr></thead>
 
     <tbody>
     <tr th:each="doctor : ${doctors}">
@@ -92,9 +91,40 @@
 
     <tr th:if="${#lists.isEmpty(doctors)}">
         <td colspan="3">No doctors found</td>
-    </tr>
+    </tr></tbody>
+    
+</table>
+
+<h2>All Appointments</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Appointment ID</th>
+            <th>Patient Name</th>
+            <th>Doctor Name</th>
+            <th>Appointment Date</th>
+            <th>Appointment Time</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr th:each="appointment : ${appointments}">
+            <td th:text="${appointment.id}"></td>
+            <td th:text="${appointment.patient.username}"></td>
+            <td th:text="${appointment.doctor.name}"></td>
+            <td th:text="${appointment.appointmentDate}"></td>
+            <td th:text="${appointment.appointmentTime}"></td>
+            <td th:text="${appointment.status}"></td>
+        </tr>
+
+        <tr th:if="${#lists.isEmpty(appointments)}">
+            <td colspan="6">No appointments found.</td>
+        </tr>
     </tbody>
 </table>
+
 
 </body>
 </html>

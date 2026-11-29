@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Appointments</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; margin: 30px; background: #f4f8fb; 
+        }
+        h1 { 
+            color: #176b87; 
+        }
+        table { 
+            width: 100%; border-collapse: collapse; background: white; 
+        }
+        th, td { 
+            padding: 12px; border: 1px solid #ddd; text-align: left; 
+        }
+        th { 
+            background: #176b87; color: white; 
+        }
+        button { 
+            background: #c62828; color: white; padding: 8px 12px; border: none; cursor: pointer; }
+        .success { 
+            color: #087443; 
+        }
+        .error { 
+            color: #c62828; 
+        }
+    </style>
+</head>
+<body>
+<h1>My Appointments</h1>
+
+<p class="success" th:if="${successMessage}"
+   th:text="${successMessage}"></p>
+<p class="error" th:if="${errorMessage}"
+   th:text="${errorMessage}"></p>
+
+<p><a th:href="@{/}">Home</a> |
+   <a th:href="@{/appointments/new}">Book Another Appointment</a></p>
+
+<table>
+    <thead>
+    <tr>
+        <th>Doctor</th>
+        <th>Specialty</th>
+        <th>Date</th>
+        <th>Time</th>
+        <th>Reason</th>
+        <th>Status</th>
+        <th>Action</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="appointment : ${appointments}">
+        <td th:text="${appointment.doctor.name}"></td>
+        <td th:text="${appointment.doctor.specialty}"></td>
+        <td th:text="${appointment.appointmentDate}"></td>
+        <td th:text="${appointment.appointmentTime}"></td>
+        <td th:text="${appointment.reason}"></td>
+        <td th:text="${appointment.status}"></td>
+        <td>
+            <form th:if="${appointment.status == 'BOOKED'}"
+                  th:action="@{/appointments/{id}/cancel(id=${appointment.id})}"
+                  method="post">
+                <button type="submit">Cancel</button>
+            </form>
+            <span th:if="${appointment.status == 'CANCELLED'}">
+                Cancelled
+            </span>
+        </td>
+    </tr>
+    <tr th:if="${#lists.isEmpty(appointments)}">
+        <td colspan="7">You have no appointments yet.</td>
+    </tr>
+    </tbody>
+</table>
+</body>
+</html>

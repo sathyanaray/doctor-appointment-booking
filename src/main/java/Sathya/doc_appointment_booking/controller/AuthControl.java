@@ -13,7 +13,8 @@ public class AuthControl {
 
     private final RegistrationService registrationService;
 
-    public AuthControl(RegistrationService registrationService) {
+    public AuthControl(RegistrationService registrationService)
+     {
         this.registrationService = registrationService;
     }
 
@@ -45,10 +46,8 @@ public class AuthControl {
             return "redirect:/login";
 
         } catch (IllegalArgumentException ex) {
-            redirectAttributes.addFlashAttribute(
-                    "errorMessage",
-                    ex.getMessage()
-            );
+            redirectAttributes.addFlashAttribute( "errorMessage",
+                    ex.getMessage());
 
             return "redirect:/register";
         }
