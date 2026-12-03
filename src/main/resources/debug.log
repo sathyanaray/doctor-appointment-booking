@@ -1,0 +1,128 @@
+[30300:25500:1202/151312.054:VERBOSE1:chrome\updater\event_history.cc:168] Failed to write security descriptor for C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl: Access is denied. (0x5)
+[30300:25500:1202/151312.055:VERBOSE1:chrome\updater\updater.cc:380] Version: 159.0.8140.0, opt, x86_64, command line: "C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --wake-all --system
+[30300:25500:1202/151312.055:VERBOSE1:chrome\updater\updater.cc:383] OS version: 10.0.26300.10075, arch: x86_64, System uptime (seconds): 18400, parent pid: 20200
+[30300:25500:1202/151312.055:VERBOSE1:chrome\updater\updater.cc:388] Available disk space in install directory (C:\Program Files (x86)\Google\GoogleUpdater): 37318373376B (34.755GiB) / 230341734400B (214.522GiB)
+[30300:25500:1202/151312.056:VERBOSE1:chrome\updater\updater.cc:392] Available disk space in temporary directory (C:\Users\sathy\AppData\Local\Temp): 37318373376B (34.755GiB) / 230341734400B (214.522GiB)
+[30300:25500:1202/151312.056:VERBOSE1:chrome\updater\updater.cc:399] Parent process command line: "C:\Program Files\Google\Chrome\Application\chrome.exe" --source-shortcut-location=taskbar
+[30300:25500:1202/151312.056:VERBOSE1:chrome\updater\util\win_util.cc:637] available: 2232M, total: 29494M, phys: 8G
+[30300:25500:1202/151312.056:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[29992:35012:1202/151312.085:VERBOSE1:chrome\updater\event_history.cc:168] Failed to write security descriptor for C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl: Access is denied. (0x5)
+[29992:35012:1202/151312.086:VERBOSE1:chrome\updater\updater.cc:380] Version: 159.0.8140.0, opt, x86_64, command line: "C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --crash-handler --system "--database=C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\Crashpad" --url=https://clients2.google.com/cr/report --annotation=prod=Update4 --annotation=ver=159.0.8140.0 "--attachment=C:\Program Files (x86)\Google\GoogleUpdater\updater.log" "--attachment=C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl" --initial-client-data=0x288,0x28c,0x290,0x284,0x294,0x7ff7827dff58,0x7ff7827dff68,0x7ff7827dff78
+[29992:35012:1202/151312.086:VERBOSE1:chrome\updater\updater.cc:383] OS version: 10.0.26300.10075, arch: x86_64, System uptime (seconds): 18400, parent pid: 30300
+[29992:35012:1202/151312.086:VERBOSE1:chrome\updater\updater.cc:388] Available disk space in install directory (C:\Program Files (x86)\Google\GoogleUpdater): 37318369280B (34.755GiB) / 230341734400B (214.522GiB)
+[29992:35012:1202/151312.086:VERBOSE1:chrome\updater\updater.cc:392] Available disk space in temporary directory (C:\Users\sathy\AppData\Local\Temp): 37318369280B (34.755GiB) / 230341734400B (214.522GiB)
+[29992:35012:1202/151312.086:VERBOSE1:chrome\updater\updater.cc:399] Parent process command line: "C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --wake-all --system
+[29992:35012:1202/151312.086:VERBOSE1:chrome\updater\util\win_util.cc:637] available: 2232M, total: 29494M, phys: 8G
+[29992:35012:1202/151312.086:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[30300:25500:1202/151312.087:VERBOSE1:chrome\updater\crash_reporter.cc:121] Crash handler launched and ready.
+[30300:25500:1202/151312.088:ERROR:chrome\updater\crash_client.cc:124] Failed to fetch completed crash reports: 3
+[30300:25500:1202/151312.088:ERROR:chrome\updater\crash_client.cc:140] Failed to fetch pending crash reports: 3
+[30300:25500:1202/151312.088:VERBOSE2:chrome\updater\usage_stats_permissions_win.cc:78] usage stats enabled by app {8A69D345-D564-463C-AFF1-A69D9E530F96}
+[30300:25500:1202/151312.089:ERROR:third_party\crashpad\crashpad\util\file\file_io_win.cc:181] CreateFile C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\Crashpad\settings.dat: Access is denied. (0x5)
+[30300:25500:1202/151312.089:ERROR:third_party\crashpad\crashpad\util\file\file_io_win.cc:181] CreateFile C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\Crashpad\settings.dat: Access is denied. (0x5)
+[30300:25500:1202/151312.089:VERBOSE1:chrome\updater\updater.cc:107] Crash reporting initialized.
+[30300:25500:1202/151312.091:VERBOSE1:chrome\updater\updater.cc:171] IsUserAdmin: 0, IsUserNonElevatedAdmin: 1, IsUACOn: 1, IsElevatedWithUACOn: 0, LUA: 1
+[30300:4440:1202/151312.092:VERBOSE1:chrome\updater\app\app_wakeall.cc:58] Launching `"C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --wake --system`
+[25728:23376:1202/151312.122:VERBOSE1:chrome\updater\event_history.cc:168] Failed to write security descriptor for C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl: Access is denied. (0x5)
+[25728:23376:1202/151312.122:VERBOSE1:chrome\updater\updater.cc:380] Version: 159.0.8140.0, opt, x86_64, command line: "C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --wake --system
+[25728:23376:1202/151312.122:VERBOSE1:chrome\updater\updater.cc:383] OS version: 10.0.26300.10075, arch: x86_64, System uptime (seconds): 18400, parent pid: 30300
+[25728:23376:1202/151312.123:VERBOSE1:chrome\updater\updater.cc:388] Available disk space in install directory (C:\Program Files (x86)\Google\GoogleUpdater): 37318365184B (34.755GiB) / 230341734400B (214.522GiB)
+[25728:23376:1202/151312.123:VERBOSE1:chrome\updater\updater.cc:392] Available disk space in temporary directory (C:\Users\sathy\AppData\Local\Temp): 37318365184B (34.755GiB) / 230341734400B (214.522GiB)
+[25728:23376:1202/151312.123:VERBOSE1:chrome\updater\updater.cc:399] Parent process command line: "C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --wake-all --system
+[25728:23376:1202/151312.123:VERBOSE1:chrome\updater\util\win_util.cc:637] available: 2233M, total: 29494M, phys: 8G
+[25728:23376:1202/151312.123:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[20140:35808:1202/151312.153:VERBOSE1:chrome\updater\event_history.cc:168] Failed to write security descriptor for C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl: Access is denied. (0x5)
+[20140:35808:1202/151312.154:VERBOSE1:chrome\updater\updater.cc:380] Version: 159.0.8140.0, opt, x86_64, command line: "C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --crash-handler --system "--database=C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\Crashpad" --url=https://clients2.google.com/cr/report --annotation=prod=Update4 --annotation=ver=159.0.8140.0 "--attachment=C:\Program Files (x86)\Google\GoogleUpdater\updater.log" "--attachment=C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl" --initial-client-data=0x288,0x28c,0x290,0x284,0x294,0x7ff7827dff58,0x7ff7827dff68,0x7ff7827dff78
+[20140:35808:1202/151312.154:VERBOSE1:chrome\updater\updater.cc:383] OS version: 10.0.26300.10075, arch: x86_64, System uptime (seconds): 18401, parent pid: 25728
+[20140:35808:1202/151312.154:VERBOSE1:chrome\updater\updater.cc:388] Available disk space in install directory (C:\Program Files (x86)\Google\GoogleUpdater): 37318365184B (34.755GiB) / 230341734400B (214.522GiB)
+[20140:35808:1202/151312.154:VERBOSE1:chrome\updater\updater.cc:392] Available disk space in temporary directory (C:\Users\sathy\AppData\Local\Temp): 37318365184B (34.755GiB) / 230341734400B (214.522GiB)
+[20140:35808:1202/151312.154:VERBOSE1:chrome\updater\updater.cc:399] Parent process command line: "C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --wake --system
+[20140:35808:1202/151312.154:VERBOSE1:chrome\updater\util\win_util.cc:637] available: 2228M, total: 29494M, phys: 8G
+[20140:35808:1202/151312.154:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[25728:23376:1202/151312.156:VERBOSE1:chrome\updater\crash_reporter.cc:121] Crash handler launched and ready.
+[25728:23376:1202/151312.157:ERROR:chrome\updater\crash_client.cc:124] Failed to fetch completed crash reports: 3
+[25728:23376:1202/151312.157:ERROR:chrome\updater\crash_client.cc:140] Failed to fetch pending crash reports: 3
+[25728:23376:1202/151312.158:VERBOSE2:chrome\updater\usage_stats_permissions_win.cc:78] usage stats enabled by app {8A69D345-D564-463C-AFF1-A69D9E530F96}
+[25728:23376:1202/151312.158:ERROR:third_party\crashpad\crashpad\util\file\file_io_win.cc:181] CreateFile C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\Crashpad\settings.dat: Access is denied. (0x5)
+[25728:23376:1202/151312.160:ERROR:third_party\crashpad\crashpad\util\file\file_io_win.cc:181] CreateFile C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\Crashpad\settings.dat: Access is denied. (0x5)
+[25728:23376:1202/151312.160:VERBOSE1:chrome\updater\updater.cc:107] Crash reporting initialized.
+[25728:23376:1202/151312.162:VERBOSE1:chrome\updater\updater.cc:171] IsUserAdmin: 0, IsUserNonElevatedAdmin: 1, IsUACOn: 1, IsElevatedWithUACOn: 0, LUA: 1
+[25728:23376:1202/151312.163:VERBOSE1:chrome\updater\ipc\update_service_internal_proxy_win.cc:158] Run
+[25728:27756:1202/151326.439:VERBOSE2:chrome\updater\ipc\update_service_internal_proxy_win.cc:67] Run result 0.
+[25728:23376:1202/151326.439:VERBOSE1:chrome\updater\app\app.cc:52] Shutdown: 0
+[25728:23376:1202/151326.439:VERBOSE1:chrome\updater\ipc\update_service_internal_proxy_win.cc:150] ~UpdateServiceInternalProxyWinImpl
+[25728:32188:1202/151326.439:VERBOSE2:chrome\updater\ipc\proxy_impl_base_win.h:58] ~ProxyImplBase
+[25728:23376:1202/151326.440:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[25728:23376:1202/151326.440:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--wake) returned 0.
+[30300:4440:1202/151326.445:VERBOSE1:chrome\updater\app\app_wakeall.cc:68] `"C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --wake --system` exited 0
+[30300:25500:1202/151326.445:VERBOSE1:chrome\updater\app\app.cc:52] Shutdown: 0
+[30300:25500:1202/151326.446:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[30300:25500:1202/151326.446:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--wake-all) returned 0.
+[20140:35808:1202/151326.446:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[20140:35808:1202/151326.446:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+[29992:35012:1202/151326.452:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[29992:35012:1202/151326.452:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+[32280:28436:1203/115026.165:VERBOSE1:chrome\updater\event_history.cc:168] Failed to write security descriptor for C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl: Access is denied. (0x5)
+[32280:28436:1203/115026.166:VERBOSE1:chrome\updater\updater.cc:380] Version: 159.0.8140.0, opt, x86_64, command line: "C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --wake-all --system
+[32280:28436:1203/115026.166:VERBOSE1:chrome\updater\updater.cc:383] OS version: 10.0.26300.10075, arch: x86_64, System uptime (seconds): 92637, parent pid: 20200
+[32280:28436:1203/115026.166:VERBOSE1:chrome\updater\updater.cc:388] Available disk space in install directory (C:\Program Files (x86)\Google\GoogleUpdater): 36734152704B (34.211GiB) / 230341734400B (214.522GiB)
+[32280:28436:1203/115026.166:VERBOSE1:chrome\updater\updater.cc:392] Available disk space in temporary directory (C:\Users\sathy\AppData\Local\Temp): 36734152704B (34.211GiB) / 230341734400B (214.522GiB)
+[32280:28436:1203/115026.166:VERBOSE1:chrome\updater\updater.cc:399] Parent process command line: "C:\Program Files\Google\Chrome\Application\chrome.exe" --source-shortcut-location=taskbar
+[32280:28436:1203/115026.166:VERBOSE1:chrome\updater\util\win_util.cc:637] available: 1492M, total: 30524M, phys: 8G
+[32280:28436:1203/115026.166:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[38304:26076:1203/115026.229:VERBOSE1:chrome\updater\event_history.cc:168] Failed to write security descriptor for C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl: Access is denied. (0x5)
+[38304:26076:1203/115026.229:VERBOSE1:chrome\updater\updater.cc:380] Version: 159.0.8140.0, opt, x86_64, command line: "C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --crash-handler --system "--database=C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\Crashpad" --url=https://clients2.google.com/cr/report --annotation=prod=Update4 --annotation=ver=159.0.8140.0 "--attachment=C:\Program Files (x86)\Google\GoogleUpdater\updater.log" "--attachment=C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl" --initial-client-data=0x294,0x298,0x29c,0x290,0x2a0,0x7ff7166aff58,0x7ff7166aff68,0x7ff7166aff78
+[38304:26076:1203/115026.229:VERBOSE1:chrome\updater\updater.cc:383] OS version: 10.0.26300.10075, arch: x86_64, System uptime (seconds): 92637, parent pid: 32280
+[38304:26076:1203/115026.229:VERBOSE1:chrome\updater\updater.cc:388] Available disk space in install directory (C:\Program Files (x86)\Google\GoogleUpdater): 36734144512B (34.211GiB) / 230341734400B (214.522GiB)
+[38304:26076:1203/115026.229:VERBOSE1:chrome\updater\updater.cc:392] Available disk space in temporary directory (C:\Users\sathy\AppData\Local\Temp): 36734144512B (34.211GiB) / 230341734400B (214.522GiB)
+[38304:26076:1203/115026.230:VERBOSE1:chrome\updater\updater.cc:399] Parent process command line: "C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --wake-all --system
+[38304:26076:1203/115026.230:VERBOSE1:chrome\updater\util\win_util.cc:637] available: 1481M, total: 30524M, phys: 8G
+[38304:26076:1203/115026.230:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[32280:28436:1203/115026.235:VERBOSE1:chrome\updater\crash_reporter.cc:121] Crash handler launched and ready.
+[32280:28436:1203/115026.236:ERROR:chrome\updater\crash_client.cc:124] Failed to fetch completed crash reports: 3
+[32280:28436:1203/115026.236:ERROR:chrome\updater\crash_client.cc:140] Failed to fetch pending crash reports: 3
+[32280:28436:1203/115026.236:VERBOSE2:chrome\updater\usage_stats_permissions_win.cc:78] usage stats enabled by app {8A69D345-D564-463C-AFF1-A69D9E530F96}
+[32280:28436:1203/115026.236:ERROR:third_party\crashpad\crashpad\util\file\file_io_win.cc:181] CreateFile C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\Crashpad\settings.dat: Access is denied. (0x5)
+[32280:28436:1203/115026.237:ERROR:third_party\crashpad\crashpad\util\file\file_io_win.cc:181] CreateFile C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\Crashpad\settings.dat: Access is denied. (0x5)
+[32280:28436:1203/115026.237:VERBOSE1:chrome\updater\updater.cc:107] Crash reporting initialized.
+[32280:28436:1203/115026.240:VERBOSE1:chrome\updater\updater.cc:171] IsUserAdmin: 0, IsUserNonElevatedAdmin: 1, IsUACOn: 1, IsElevatedWithUACOn: 0, LUA: 1
+[32280:35676:1203/115026.241:VERBOSE1:chrome\updater\app\app_wakeall.cc:58] Launching `"C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --wake --system`
+[39896:35084:1203/115026.292:VERBOSE1:chrome\updater\event_history.cc:168] Failed to write security descriptor for C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl: Access is denied. (0x5)
+[39896:35084:1203/115026.292:VERBOSE1:chrome\updater\updater.cc:380] Version: 159.0.8140.0, opt, x86_64, command line: "C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --wake --system
+[39896:35084:1203/115026.292:VERBOSE1:chrome\updater\updater.cc:383] OS version: 10.0.26300.10075, arch: x86_64, System uptime (seconds): 92637, parent pid: 32280
+[39896:35084:1203/115026.293:VERBOSE1:chrome\updater\updater.cc:388] Available disk space in install directory (C:\Program Files (x86)\Google\GoogleUpdater): 36734144512B (34.211GiB) / 230341734400B (214.522GiB)
+[39896:35084:1203/115026.293:VERBOSE1:chrome\updater\updater.cc:392] Available disk space in temporary directory (C:\Users\sathy\AppData\Local\Temp): 36734144512B (34.211GiB) / 230341734400B (214.522GiB)
+[39896:35084:1203/115026.293:VERBOSE1:chrome\updater\updater.cc:399] Parent process command line: "C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --wake-all --system
+[39896:35084:1203/115026.293:VERBOSE1:chrome\updater\util\win_util.cc:637] available: 1479M, total: 30524M, phys: 8G
+[39896:35084:1203/115026.293:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[13216:30256:1203/115026.399:VERBOSE1:chrome\updater\event_history.cc:168] Failed to write security descriptor for C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl: Access is denied. (0x5)
+[13216:30256:1203/115026.400:VERBOSE1:chrome\updater\updater.cc:380] Version: 159.0.8140.0, opt, x86_64, command line: "C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --crash-handler --system "--database=C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\Crashpad" --url=https://clients2.google.com/cr/report --annotation=prod=Update4 --annotation=ver=159.0.8140.0 "--attachment=C:\Program Files (x86)\Google\GoogleUpdater\updater.log" "--attachment=C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl" --initial-client-data=0x28c,0x290,0x294,0x288,0x298,0x7ff7166aff58,0x7ff7166aff68,0x7ff7166aff78
+[13216:30256:1203/115026.400:VERBOSE1:chrome\updater\updater.cc:383] OS version: 10.0.26300.10075, arch: x86_64, System uptime (seconds): 92637, parent pid: 39896
+[13216:30256:1203/115026.401:VERBOSE1:chrome\updater\updater.cc:388] Available disk space in install directory (C:\Program Files (x86)\Google\GoogleUpdater): 36734078976B (34.211GiB) / 230341734400B (214.522GiB)
+[13216:30256:1203/115026.401:VERBOSE1:chrome\updater\updater.cc:392] Available disk space in temporary directory (C:\Users\sathy\AppData\Local\Temp): 36734078976B (34.211GiB) / 230341734400B (214.522GiB)
+[13216:30256:1203/115026.401:VERBOSE1:chrome\updater\updater.cc:399] Parent process command line: "C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --wake --system
+[13216:30256:1203/115026.401:VERBOSE1:chrome\updater\util\win_util.cc:637] available: 1423M, total: 30524M, phys: 8G
+[13216:30256:1203/115026.401:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[39896:35084:1203/115026.405:VERBOSE1:chrome\updater\crash_reporter.cc:121] Crash handler launched and ready.
+[39896:35084:1203/115026.406:ERROR:chrome\updater\crash_client.cc:124] Failed to fetch completed crash reports: 3
+[39896:35084:1203/115026.407:ERROR:chrome\updater\crash_client.cc:140] Failed to fetch pending crash reports: 3
+[39896:35084:1203/115026.407:VERBOSE2:chrome\updater\usage_stats_permissions_win.cc:78] usage stats enabled by app {8A69D345-D564-463C-AFF1-A69D9E530F96}
+[39896:35084:1203/115026.407:ERROR:third_party\crashpad\crashpad\util\file\file_io_win.cc:181] CreateFile C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\Crashpad\settings.dat: Access is denied. (0x5)
+[39896:35084:1203/115026.408:ERROR:third_party\crashpad\crashpad\util\file\file_io_win.cc:181] CreateFile C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\Crashpad\settings.dat: Access is denied. (0x5)
+[39896:35084:1203/115026.408:VERBOSE1:chrome\updater\updater.cc:107] Crash reporting initialized.
+[39896:35084:1203/115026.410:VERBOSE1:chrome\updater\updater.cc:171] IsUserAdmin: 0, IsUserNonElevatedAdmin: 1, IsUACOn: 1, IsElevatedWithUACOn: 0, LUA: 1
+[39896:35084:1203/115026.414:VERBOSE1:chrome\updater\ipc\update_service_internal_proxy_win.cc:158] Run
+[39896:39096:1203/115041.799:VERBOSE2:chrome\updater\ipc\update_service_internal_proxy_win.cc:67] Run result 0.
+[39896:35084:1203/115041.803:VERBOSE1:chrome\updater\app\app.cc:52] Shutdown: 0
+[39896:35084:1203/115041.803:VERBOSE1:chrome\updater\ipc\update_service_internal_proxy_win.cc:150] ~UpdateServiceInternalProxyWinImpl
+[39896:37204:1203/115041.803:VERBOSE2:chrome\updater\ipc\proxy_impl_base_win.h:58] ~ProxyImplBase
+[39896:35084:1203/115041.816:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[39896:35084:1203/115041.816:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--wake) returned 0.
+[32280:35676:1203/115041.857:VERBOSE1:chrome\updater\app\app_wakeall.cc:68] `"C:\Program Files (x86)\Google\GoogleUpdater\159.0.8140.0\updater.exe" --wake --system` exited 0
+[32280:28436:1203/115041.858:VERBOSE1:chrome\updater\app\app.cc:52] Shutdown: 0
+[13216:30256:1203/115041.866:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[13216:30256:1203/115041.866:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+[32280:28436:1203/115041.946:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[32280:28436:1203/115041.946:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--wake-all) returned 0.
+[38304:26076:1203/115042.082:VERBOSE1:chrome\updater\event_history.cc:239] Failed to write history event: logging not initialized
+[38304:26076:1203/115042.083:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--crash-handler) returned 0.
